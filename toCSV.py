@@ -3,6 +3,10 @@
 import sys, json
 
 
+if len(sys.argv) != 2:
+    print("usage: toCSV.py <trace.json>", file=sys.stderr)
+    raise SystemExit(1)
+
 with open(sys.argv[1]) as jsonFile:
         data = json.load(jsonFile)
 
