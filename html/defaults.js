@@ -227,7 +227,7 @@ let SiteCirclesColors = ['#000000', '#000000', '#000000'];
 let SiteCirclesLineDash = null; // null - solid line, [5, 5] - dashed line with 5 pixel lines and spaces in between
 
 // Controls page title, righthand pane when nothing is selected
-let PageName = "tar1090";
+let PageName = "ADS-B Radar EU";
 
 // Show country flags by ICAO addresses?
 let ShowFlags = true;
@@ -265,7 +265,7 @@ let utcTimesLive = false;
 // Use UTC for historic labels
 let utcTimesHistoric = true;
 
-// Only display labels when zoomed in this far:
+// Only display labels when zoomed in this faro:
 let labelZoom = 0;
 let labelZoomGround = 14.8;
 let labelZoomAIS = 11.8;
@@ -285,9 +285,9 @@ let showZoomLevel = false;
 // Default state of the U / T / L / O / K buttons on page load.
 // L / O / K are remembered by the browser once clicked, the default only applies before that.
 // O has no visible effect unless labels (L) are on.
-let defaultMilitaryOnly = false;    // U: only show military aircraft
+let defaultMilitaryOnly = false;     // U: only show military aircraft
 let defaultAllTracks = false;       // T: show all tracks
-let defaultLabels = false;          // L: aircraft labels
+let defaultLabels = false;           // L: aircraft labels
 let defaultExtendedLabels = 0;      // O: label extension, 0 - 3
 let defaultTrackLabels = false;     // K: track labels
 
