@@ -1,26 +1,9 @@
-# EU-REBRAND
+# adsb-radar-eu
 
-## What it does (plain words)
+EU rebrand of [wiedehopf/tar1090](https://github.com/wiedehopf/tar1090), a web interface for ADS-B receiver data.
 
-sky-pulse is a web interface for ADS-B aircraft tracking. It displays live aircraft positions from a readsb or dump1090-fa decoder.
-
-## License found
-
-- SPDX id: GPL-2.0-or-later (LICENSE file states GPL v2 or later)
-- Source: https://github.com/wiedehopf/tar1090/blob/master/LICENSE
-- Original license notice kept.
-
-## Changes made
-
-- Rebranded project name to sky-pulse in README.
-- Improved toCSV.py to validate its argument count.
-- Added tests/test_tocsv.py (2 tests, passing).
-
-## What was NOT changed
-
-- Core web interface code and assets.
-- Original license text and author credits.
-
-## Buyer use case (sector archetype)
-
-Air-traffic situational awareness for a regional airport operations centre.
+- Licence: GPL-2.0-or-later. Upstream licence, notices and credits are kept.
+- Open source: yes. This fork is public and fully open source.
+- What the system does: shows live aircraft from a local ADS-B receiver on a map with history trails.
+- What changed: README title, intro and badges; this notice. Flags, URLs and formats are unchanged.
+- Buyer use case: EU airports, airspace researchers and community receivers need an open situational map.
